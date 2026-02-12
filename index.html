@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blossom Bouquet | Rangkaian Bunga Spesial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #e91e63;
+      --secondary: #4caf50;
+      --whatsapp: #25D366;
+      --light-pink: #fff9fb;
+      --soft-green: #f8fdf8;
+      --dark: #333;
+      --gray: #777;
+      --light-gray: #f5f5f5;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--dark);
+      line-height: 1.6;
+      background-color: #fff;
+      overflow-x: hidden;
+    }
+    
+    .header {
+  background:
+    linear-gradient(rgba(202, 196, 198, 0.65), rgba(110, 91, 98, 0.65)),
+    url("hero.jpg") center/cover no-repeat;
+  text-align: center;
+  padding: 4rem 1.5rem;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+    
+    .business-name {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3.2rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    
+    .tagline {
+      font-size: 1.3rem;
+      color: #e6007e;
+      margin-bottom: 1.8rem;
+      font-weight: 500;
+    }
+    
+    .whatsapp-cta {
+      display: inline-block;
+      background: var(--whatsapp);
+      color: white;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.15rem;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      transition: all 0.3s ease;
+      border: 2px solid var(--whatsapp);
+      margin: 10px 0;
+    }
+    
+    .whatsapp-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+      background: #128c7e;
+    }
+    
+    .whatsapp-cta i {
+      margin-right: 8px;
+      font-size: 1.3rem;
+    }
+    
+    .section {
+      padding: 2.5rem 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+      position: relative;
+      display: inline-block;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 3px;
+      background: var(--secondary);
+      border-radius: 3px;
+    }
+    
+    .section-subtitle {
+      text-align: center;
+      font-size: 1.1rem;
+      color: var(--gray);
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .about-content {
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--gray);
+      margin-top: 25px;
+      line-height: 1.7;
+    }
+    
+    /* ===== KEUNGGULAN USAHA ===== */
+    .advantages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    
+    .advantage-card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(233, 30, 99, 0.1);
+    }
+    
+    .advantage-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(233, 30, 99, 0.15);
+      border-color: var(--primary);
+    }
+    
+    .advantage-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--light-pink), #ffe4e9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      color: var(--primary);
+      font-size: 1.8rem;
+      box-shadow: 0 3px 10px rgba(233, 30, 99, 0.2);
+    }
+    
+    .advantage-title {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    
+    .advantage-desc {
+      color: var(--gray);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    
+    /* ===== ALUR PEMESANAN ===== */
+    .steps-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-top: 30px;
+      position: relative;
+    }
+    
+    .steps-container::before {
+      content: "";
+      position: absolute;
+      left: 35px;
+      top: 20px;
+      bottom: 20px;
+      width: 3px;
+      background: var(--secondary);
+      border-radius: 3px;
+    }
+    
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      position: relative;
+      padding-left: 80px;
+    }
+    
+    .step-number {
+      position: absolute;
+      left: 0;
+      width: 50px;
+      height: 50px;
+      background: var(--secondary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.4rem;
+      box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+      flex-shrink: 0;
+    }
+    
+    .step-title {
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: var(--dark);
+      margin-bottom: 8px;
+    }
+    
+    .step-desc {
+      color: var(--gray);
+      line-height: 1.6;
+    }
+    
+    /* ===== PRODUK ===== */
+    .products-title {
+      text-align: center;
+      font-size: 1.8rem;
+      margin: 2rem 0 2.5rem;
+      color: var(--primary);
+    }
+    
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    
+    .product-img {
+      height: 220px;
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      display: block;
+    }
+    
+    .product-card:hover .product-img img {
+      transform: scale(1.05);
+    }
+    
+    .product-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(233, 30, 99, 0.85);
+      color: white;
+      padding: 8px 15px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    
+    .product-card:hover .product-overlay {
+      transform: translateY(0);
+    }
+    
+    .product-name {
+      font-weight: 600;
+      font-size: 1.35rem;
+      padding: 15px;
+      color: var(--primary);
+      text-align: center;
+    }
+    
+    .product-desc {
+      padding: 0 15px 20px;
+      text-align: center;
+      color: var(--gray);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    
+    /* ===== CTA FINAL ===== */
+    .final-cta {
+      background: linear-gradient(135deg, var(--soft-green) 0%, #f0f9f0 100%);
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      margin: 2rem 0;
+      border-radius: 20px;
+      border: 1px dashed #a5d6a7;
+    }
+    
+    .final-cta-title {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      color: #2e7d32;
+      font-weight: 600;
+    }
+    
+    /* ===== FLOATING WHATSAPP ===== */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 65px;
+      height: 65px;
+      background: var(--whatsapp);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.6);
+      text-decoration: none;
+      z-index: 1000;
+      transition: all 0.3s ease;
+      border: 3px solid white;
+    }
+    
+    .floating-whatsapp:hover {
+      transform: scale(1.1) rotate(10deg);
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.8);
+    }
+    
+    /* ===== FOOTER ===== */
+    .footer-note {
+      text-align: center;
+      padding: 15px;
+      color: var(--gray);
+      font-size: 0.9rem;
+      background: #f9f9f9;
+      margin-top: 10px;
+      border-top: 1px solid #eee;
+    }
+    
+    /* ===== MEDIA QUERIES ===== */
+    @media (max-width: 768px) {
+      .business-name {
+        font-size: 2.6rem;
+      }
+      .tagline {
+        font-size: 1.15rem;
+      }
+      .whatsapp-cta {
+        padding: 12px 28px;
+        font-size: 1.05rem;
+      }
+      .section {
+        padding: 2rem 1.2rem;
+      }
+      .floating-whatsapp {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+      }
+      .product-img {
+        height: 200px;
+      }
+      
+      /* Alur pemesanan mobile */
+      .steps-container::before {
+        left: 25px;
+      }
+      .step-item {
+        padding-left: 70px;
+      }
+      .step-number {
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .business-name {
+        font-size: 2.3rem;
+      }
+      .tagline {
+        font-size: 1.05rem;
+      }
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+      .product-img {
+        height: 190px;
+      }
+      
+      /* Keunggulan mobile */
+      .advantages-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      /* Alur pemesanan mobile */
+      .steps-container::before {
+        display: none;
+      }
+      .step-item {
+        padding-left: 0;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .step-number {
+        margin-bottom: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER + CTA UTAMA -->
+  <header class="header">
+    <h1 class="business-name">Blossom Bouquet</h1>
+    <div class="tagline">✨ Rangkaian Bunga Segar untuk Setiap Momen Spesial Anda</div>
+    <a href="https://wa.me/6281234567890?text=Halo%20Blossom%20Bouquet%2C%20saya%20tertarik%20pesan%20bouquet.%20Mohon%20info%20lebih%20lanjut%20ya%21" class="whatsapp-cta">
+      <i class="fab fa-whatsapp"></i>Pesan Sekarang
+    </a>
+  </header>
+
+  <!-- PROFIL SINGKAT USAHA -->
+  <section class="section">
+    <h2 class="section-title">Tentang Kami</h2>
+    <p class="about-content">
+      Blossom Bouquet hadir sejak 2020 dengan komitmen menyajikan rangkaian bunga segar premium untuk momen berharga Anda. Setiap bouquet dirangkai dengan bunga pilihan terbaik oleh florist berpengalaman. Kami percaya bunga adalah bahasa cinta yang universal — biarkan kami membantu Anda menyampaikannya dengan indah.
+    </p>
+  </section>
+
+  <!-- KEUNGGULAN USAHA -->
+  <section class="section" style="background-color: var(--light-pink);">
+    <h2 class="section-title">Keunggulan Kami</h2>
+    <p class="section-subtitle">Mengapa memilih Blossom Bouquet untuk momen spesial Anda?</p>
+    
+    <div class="advantages-grid">
+      <!-- Keunggulan 1 -->
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fas fa-seedling"></i>
+        </div>
+        <h3 class="advantage-title">Bunga Segar Premium</h3>
+        <p class="advantage-desc">Bunga dipilih langsung dari petani lokal setiap pagi untuk memastikan kesegaran dan kualitas terbaik.</p>
+      </div>
+      
+      <!-- Keunggulan 2 -->
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fas fa-truck"></i>
+        </div>
+        <h3 class="advantage-title">Pengiriman Cepat</h3>
+        <p class="advantage-desc">Pesan hari ini, dikirim besok! Gratis ongkir untuk wilayah Jakarta Pusat.</p>
+      </div>
+      
+      <!-- Keunggulan 3 -->
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fas fa-gift"></i>
+        </div>
+        <h3 class="advantage-title">Kemasan Elegan</h3>
+        <p class="advantage-desc">Setiap bouquet dikemas dengan wrapping premium dan kartu ucapan personal.</p>
+      </div>
+      
+      <!-- Keunggulan 4 -->
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3 class="advantage-title">Layanan 24 Jam</h3>
+        <p class="advantage-desc">Tim kami siap membantu Anda kapan saja melalui WhatsApp untuk konsultasi gratis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALUR PEMESANAN -->
+  <section class="section">
+    <h2 class="section-title">Cara Pemesanan</h2>
+    <p class="section-subtitle">Proses pemesanan mudah dan cepat dalam 5 langkah sederhana</p>
+    
+    <div class="steps-container">
+      <!-- Langkah 1 -->
+      <div class="step-item">
+        <div class="step-number">1</div>
+        <div>
+          <h3 class="step-title">Pilih Bouquet</h3>
+          <p class="step-desc">Pilih rangkaian bunga favorit Anda dari katalog atau konsultasikan desain custom sesuai keinginan Anda.</p>
+        </div>
+      </div>
+      
+      <!-- Langkah 2 -->
+      <div class="step-item">
+        <div class="step-number">2</div>
+        <div>
+          <h3 class="step-title">Hubungi Kami</h3>
+          <p class="step-desc">Klik tombol WhatsApp dan sampaikan pilihan bouquet, tanggal pengiriman, dan alamat lengkap Anda.</p>
+        </div>
+      </div>
+      
+      <!-- Langkah 3 -->
+      <div class="step-item">
+        <div class="step-number">3</div>
+        <div>
+          <h3 class="step-title">Konfirmasi Pesanan</h3>
+          <p class="step-desc">Tim kami akan mengirimkan detail pesanan, total harga, dan estimasi waktu pembuatan.</p>
+        </div>
+      </div>
+      
+      <!-- Langkah 4 -->
+      <div class="step-item">
+        <div class="step-number">4</div>
+        <div>
+          <h3 class="step-title">Lakukan Pembayaran</h3>
+          <p class="step-desc">Transfer ke rekening kami dan konfirmasi pembayaran. Pesanan akan diproses setelah pembayaran diverifikasi.</p>
+        </div>
+      </div>
+      
+      <!-- Langkah 5 -->
+      <div class="step-item">
+        <div class="step-number">5</div>
+        <div>
+          <h3 class="step-title">Terima Pesanan</h3>
+          <p class="step-desc">Bouquet segar akan dikirim tepat waktu ke alamat Anda dengan kemasan yang aman dan cantik.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK (MAKS 3) -->
+  <section class="section" style="background-color: var(--light-pink);">
+    <h2 class="products-title">Rangkaian Favorit</h2>
+    <div class="products-grid">
+      <!-- Produk 1 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="mawar.jpg" alt="Bouquet Romantis dengan mawar merah dan putih">
+          <div class="product-overlay">Mawar Premium + Eucalyptus</div>
+        </div>
+        <div class="product-name">Bouquet Romantis</div>
+        <div class="product-desc">Mawar merah & putih dengan eucalyptus segar. Sempurna untuk anniversary, lamaran, atau ungkapan cinta.</div>
+      </div>
+      
+      <!-- Produk 2 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="matahri.jpg" alt="Bouquet Ceria dengan bunga matahari dan gerbera kuning">
+          <div class="product-overlay">Matahari + Lily</div>
+        </div>
+        <div class="product-name">Bouquet Ceria</div>
+        <div class="product-desc">Bunga matahari, dan lily. Cocok untuk ulang tahun, wisuda, atau penyemangat hari.</div>
+      </div>
+      
+      <!-- Produk 3 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="lily.jpg" alt="Bouquet Minimalis Elegan dengan bunga putih dan hijau alami">
+          <div class="product-overlay">Lily Putih + Hijau Alami</div>
+        </div>
+        <div class="product-name">Minimalis Elegan</div>
+        <div class="product-desc">Desain simpel dengan bunga putih & hijau alami. Ideal untuk dekorasi kantor, acara formal, atau hadiah profesional.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA AKHIR + CATATAN -->
+  <section class="section">
+    <div class="final-cta">
+      <div class="final-cta-title">✨ Gratis Ongkir Wilayah Jakarta Pusat | Pesan Hari Ini, Dikirim Besok!</div>
+      <a href="https://wa.me/6281234567890?text=Halo%20Blossom%20Bouquet%2C%20saya%20mau%20pesan%20bouquet.%20Mohon%20kirim%20katalog%20lengkap%20ya%21" class="whatsapp-cta">
+        <i class="fab fa-whatsapp"></i>Hubungi via WhatsApp
+      </a>
+    </div>
+    
+    <div class="footer-note">
+      <p>📱 <strong>Blossom Bouquet</strong> - Toko Bunga Online Terpercaya di Jakarta<br>
+      🌸 Buka Setiap Hari | Pengiriman 08.00 - 20.00 WIB</p>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON (MOBILE OPTIMIZED) -->
+  <a href="https://wa.me/6281234567890?text=Halo%20Blossom%20Bouquet%2C%20saya%20lihat%20dari%20website.%20Ada%20yang%20ingin%20saya%20tanyakan%21" 
+     class="floating-whatsapp" 
+     aria-label="Chat WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- SCRIPT UNTUK ANIMASI SEDERHANA -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Efek hover pada card keunggulan saat load
+      const advantageCards = document.querySelectorAll('.advantage-card');
+      advantageCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+          card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          card.style.opacity = '1';
+          card.style.transform = 'translateY(0)';
+        }, 200 + index * 100);
+      });
+      
+      // Efek muncul bertahap pada langkah pemesanan
+      const stepItems = document.querySelectorAll('.step-item');
+      stepItems.forEach((item, index) => {
+        item.style.opacity = '0';
+        item.style.transform = 'translateX(-20px)';
+        setTimeout(() => {
+          item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          item.style.opacity = '1';
+          item.style.transform = 'translateX(0)';
+        }, 500 + index * 150);
+      });
+      
+      // Efek hover pada card produk saat load
+      const productCards = document.querySelectorAll('.product-card');
+      productCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+          card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          card.style.opacity = '1';
+          card.style.transform = 'translateY(0)';
+        }, 1000 + index * 150);
+      });
+      
+      // Get current year for footer
+      const currentYear = new Date().getFullYear();
+      const footerNote = document.querySelector('.footer-note p');
+      if (footerNote) {
+        footerNote.innerHTML = footerNote.innerHTML.replace(/(\d{4})/, currentYear);
+      }
+    });
+  </script>
+</body>
+</html>
